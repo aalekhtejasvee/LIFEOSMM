@@ -29,7 +29,7 @@ function isoDaysAgo(n: number): string {
 }
 
 const HABIT_SEEDS: [string, string, string, string][] = [
-  ["Morning walk", "20 min walk before 8am", "", "#22c55e"],
+  ["Morning walk", "20 min walk before 8am", "🏃", "#22c55e"],
   ["Read 20 pages", "Koi bhi self-growth book", "📖", "#6366f1"],
   ["No sugar", "Shakkar-free din", "🥤", "#f59e0b"],
   ["Deep work 90 min", "Phone off, single task", "🎯", "#06b6d4"],

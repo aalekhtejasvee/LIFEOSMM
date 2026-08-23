@@ -119,7 +119,15 @@ export function loginDemo(): AuthResult {
   const email = "demo@lifeos.app";
   resetAllData();
   const d: LocalData = seedDemoData(email);
-  saveData(() => d);
+  saveData((data) => {
+    data.profile = d.profile;
+    data.goals = d.goals;
+    data.habits = d.habits;
+    data.checkins = d.checkins;
+    data.txns = d.txns;
+    data.decisions = d.decisions;
+    data.messages = d.messages;
+  });
 
   const users = readUsers().filter((u) => u.email !== email);
   users.push({ id: d.profile!.id, email, password: "demo123", fullName: "Aarav Sharma", createdAt: new Date().toISOString() });

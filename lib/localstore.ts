@@ -152,7 +152,7 @@ function emit() {
   listeners.forEach((fn) => fn());
 }
 
-export function saveData(mutator: (d: LocalData) => unknown): LocalData {
+export function saveData(mutator: (d: LocalData) => void): LocalData {
   const next = structuredClone(loadData());
   mutator(next);
   cache = next;
